@@ -1,0 +1,39 @@
+name: Bug report
+description: Something looks wrong, crashes or is slow.
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happens
+      description: And what you expected instead. A screenshot or a short recording helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The smallest piece of code that shows it, or a link to a repository.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and system version
+      placeholder: Pixel 5, Android 14
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Rajo Glass version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: react-native
+    attributes:
+      label: React Native version
+      placeholder: 0.89.0
+    validations:
+      required: true
